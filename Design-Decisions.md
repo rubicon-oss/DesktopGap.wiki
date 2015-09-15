@@ -84,7 +84,7 @@ An abstract representation (using a file handle, e.g. a GUID) of files with suit
 
 Therefore, files will be read and dealt with in C#, while access is still easily possible from within JavaScript. Moreover, this API will can be further extended with custom Plug Ins, hence, many different operations on files are possible without breaking compatibility to standardized file functionality.
 
-### IWebBrowser2, commands and how to prevent them
+## IWebBrowser2, commands and how to prevent them
 
 One of the main issues in DesktopGap will be to control the "normal" behavior of web browsers: Back, Forward, Refresh, Print, etc. should not be callable by the user since it is likely to break page flow and cause all sorts of abnormalities. However, after removing the corresponding buttons from the UI, their functionality remained and could still be activated with keyboard shortcuts. This was initially believed to be done by an object passed into the .NET implementation of the web browser (whose hard cast to an internal interface prohibited a simple solution) - however, the keyboard shortcuts turned out to be handled somewhere internally, and are therefore inaccessible to us.
 
