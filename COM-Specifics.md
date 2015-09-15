@@ -13,7 +13,7 @@ This has been done for the following reasons:
 
 Using (and customizing) this control however also means using COM since IE is largely COM-based (http://msdn.microsoft.com/en-us/library/aa741312.aspx). But now for some specifics:
 
-## WebBrowser Customization
+# WebBrowser Customization
 The core part of the customized WebBrowser control consists of several classes:
 
 com-webbrowser.png
@@ -265,7 +265,7 @@ Also the creation of the original HTTP protocol handler has to be done in the di
 }
 ````
 
-## Issues
+### Issues
 
 The main issues are rendering problems, which also sometimes lead to crashes (upon debugging often the Read() or even Start() methods of the _wrapped object_ are waiting for a lock - which, since it is executed on the GUI thread, freezes the application), as well as including external objects (e.g. ActiveX) also unpredictably crashes for similar reasons.
 
@@ -278,6 +278,6 @@ What has been tried:
 * Double-check interfaces and parameters: In C++ the Start() method seems to have a return value (a HRESULT), however in C# adding one will crash everything.
 * Use locking instead of threads: MTA execution will still lead to exceptions.
 
-## Alternatives
+### Alternatives
 As an alternative HTTP(S) could be re-implemented as a whole (namespace: DesktopGap.Clients.Windows.Protocol.Wrapper.Experimental) using C# web requests and other things. However, this did not yield the expected results, which is suspected to be caused by a "wrong" order of method calls or similar confusions. This is also due to the lack of proper documentation, and the examples found on the internet have been helpful, but often too simple.
 Another alternative would be using a locally running proxy where every request is redirected to (since proxies can only be set system-wide - especially for IE instances), which is also an experiment in this namespace.
