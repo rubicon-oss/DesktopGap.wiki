@@ -34,7 +34,7 @@ public abstract class AddInBase : IDisposable, IEquatable<AddInBase>
 // ... 
 ````
 
-## External Events
+# External Events
 In order to get type-safe, customizable events that are passed through to the correct document
 in JavaScript, some thoughts are required:
 
