@@ -3,7 +3,7 @@ DesktopGap is a project to improve enterprise web applications by providing a de
 
 For more details on why some things are how they are, please visit Design Decisions. For more practical advice please visit the following pages:
 
-* Configuration
+* [Configuration](https://github.com/rubicon-oss/DesktopGap/wiki/Example)
 * COM Specifics
 * AddIns
 
