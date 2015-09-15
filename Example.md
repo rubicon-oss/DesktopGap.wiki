@@ -60,7 +60,7 @@ The head of the configuration is due to the use of C#'s Configuration classes, s
   </configSections>
 ````
 
-### <application>
+### \<application\>
 The next part is the configuration itself: In the <application> tag, information about the web application is stored:
 
 The name of the web application (displayed in the title bar of DesktopGap):
@@ -86,7 +86,7 @@ _homeUrl="http://localhost:3936"_
 
 _alwaysOpenHomeUrl="true"_
 
-optional [LINK MISSING] Make the home tab behave like any other tab (or not)
+optional [Link Missing] Make the home tab behave like any other tab (or not)
 
 _allowCloseHomeTab="false"_
 
@@ -98,7 +98,7 @@ _alwaysShowUrl="false"_
 
 _icon="http://localhost:3936/favicon.png"_
 
-### <tabColors>
+### \<tabColors\>
 Color the tab headers according to their content.
 
 (optional) Color for home tab.
@@ -109,11 +109,11 @@ _home="#CEECF5"_
 
 _application="#00FF00"_
 
-optional Color for a tab containing an non-application URL.
+optional [Link Missing] Color for a tab containing an non-application URL.
 
 _nonApplication="#FF4000"_
 
-### <security>
+### \<security\>
 * <applicationUrls> URLs belonging to the web application. Allow AddIn access.
 * <startupUrls> URLs the application can be entered with (from external URLs and when starting). Subset of applicationUrls.
 * <allowedNonApplicationUrls> External URLs that should be allowed in DesktopGap. No AddIn access.
