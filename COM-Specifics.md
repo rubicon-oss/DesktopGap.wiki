@@ -16,7 +16,8 @@ Using (and customizing) this control however also means using COM since IE is la
 # WebBrowser Customization
 The core part of the customized WebBrowser control consists of several classes:
 
-com-webbrowser.png
+
+![](images/com-webbrowser.png)
 
 As shown, the browser's base class is abstract and derived from WebBrowser in order to provide the basic infrastructure to customize two important aspects: [DocumentHostUiHandler](http://msdn.microsoft.com/en-us/library/aa753260(v=vs.85).aspx) and [WebBrowserEvents](http://msdn.microsoft.com/en-us/library/aa768283(v=vs.85).aspx). These two are responsible for providing UI-centric and web-centric functionality using .NET's COM interop (defined in the interfaces). Again, the abstract base classes implement defaults for their implementations to override in order to improve readability.
 
