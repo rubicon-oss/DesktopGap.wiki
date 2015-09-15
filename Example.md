@@ -46,10 +46,10 @@ To configure DesktopGap a configuration file has to be provided, similar to this
 
 This file contains most of the necessary (but all of the required) configuration parameters.
 
-## Details
+# Details
 Here, the configuration is explained step-by-step, from top to bottom.
 
-### <configSections>
+## \<configSections\>
 
 The head of the configuration is due to the use of C#'s Configuration classes, so this information does not have any effects on the configuration itself (except for probably invalidating it if changed)
 
@@ -60,7 +60,7 @@ The head of the configuration is due to the use of C#'s Configuration classes, s
   </configSections>
 ````
 
-### \<application\>
+## \<application\>
 The next part is the configuration itself: In the <application> tag, information about the web application is stored:
 
 The name of the web application (displayed in the title bar of DesktopGap):
@@ -98,7 +98,7 @@ _alwaysShowUrl="false"_
 
 _icon="http://localhost:3936/favicon.png"_
 
-### \<tabColors\>
+## \<tabColors\>
 Color the tab headers according to their content.
 
 (optional) Color for home tab.
@@ -113,7 +113,7 @@ optional [Link Missing] Color for a tab containing an non-application URL.
 
 _nonApplication="#FF4000"_
 
-### \<security\>
+## \<security\>
 * <applicationUrls> URLs belonging to the web application. Allow AddIn access.
 * <startupUrls> URLs the application can be entered with (from external URLs and when starting). Subset of applicationUrls.
 * <allowedNonApplicationUrls> External URLs that should be allowed in DesktopGap. No AddIn access.
