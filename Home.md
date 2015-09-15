@@ -1,7 +1,7 @@
 # DesktopGap
 DesktopGap is a project to improve enterprise web applications by providing a deep integration into the client's operating system. Thereby usability as well as functionality can be improved, while providing developers a tighter control over how the user experiences the overall application.
 
-For more details on why some things are how they are, please visit Design Decisions. For more practical advice please visit the following pages:
+For more details on why some things are how they are, please visit [Design Decisions](https://github.com/rubicon-oss/DesktopGap/wiki/Design-Decisions). For more practical advice please visit the following pages:
 
 * [Configuration](https://github.com/rubicon-oss/DesktopGap/wiki/Example)
 * [COM Specifics](https://github.com/rubicon-oss/DesktopGap/wiki/COM-Specifics)
