@@ -5,6 +5,6 @@ For more details on why some things are how they are, please visit Design Decisi
 
 * [Configuration](https://github.com/rubicon-oss/DesktopGap/wiki/Example)
 * [COM Specifics](https://github.com/rubicon-oss/DesktopGap/wiki/COM-Specifics)
-* AddIns
+* [AddIns](https://github.com/rubicon-oss/DesktopGap/wiki/AddIns)
 
 Accompanying the project, a Master's thesis has been created which accounts for some of the scientific backgrounds implemented into DesktopGap. Download it here. 
