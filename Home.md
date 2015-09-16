@@ -7,4 +7,4 @@ For more details on why some things are how they are, please visit [Design Decis
 * [COM Specifics](https://github.com/rubicon-oss/DesktopGap/wiki/COM-Specifics)
 * [AddIns](https://github.com/rubicon-oss/DesktopGap/wiki/AddIns)
 
-Accompanying the project, a Master's thesis has been created which accounts for some of the scientific backgrounds implemented into DesktopGap. Download it here. 
+Accompanying the project, a Master's thesis has been created which accounts for some of the scientific backgrounds implemented into DesktopGap.
